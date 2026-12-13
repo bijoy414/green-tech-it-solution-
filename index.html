@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Green Tech IT Solution | সিকিউরিটি ও আইটি সলিউশন</title>
+  <title>Green Tech IT Solution | সিকিউরিটি, বায়োমেট্রিক ও POS সলিউশন</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Hind+Siliguri:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap" rel="stylesheet">
@@ -44,7 +44,7 @@
       position: sticky;
       top: 0;
       z-index: 1000;
-      background: rgba(7, 19, 15, 0.92);
+      background: rgba(7, 19, 15, 0.94);
       backdrop-filter: blur(10px);
       border-bottom: 1px solid rgba(16, 185, 129, 0.2);
     }
@@ -85,14 +85,14 @@
     nav {
       display: flex;
       align-items: center;
-      gap: 1.5rem;
+      gap: 1.25rem;
     }
 
     nav a {
       color: #cbd5e1;
       text-decoration: none;
       font-weight: 500;
-      font-size: 0.98rem;
+      font-size: 0.96rem;
       transition: color 0.2s ease;
     }
 
@@ -103,7 +103,7 @@
     .nav-cta {
       background: var(--primary);
       color: #fff !important;
-      padding: 0.5rem 1.1rem;
+      padding: 0.5rem 1.05rem;
       border-radius: 8px;
       font-weight: 600 !important;
     }
@@ -128,7 +128,7 @@
       background: radial-gradient(circle at top right, rgba(16, 185, 129, 0.22), transparent 45%),
                   linear-gradient(160deg, var(--bg-dark) 0%, #0b241c 100%);
       color: var(--text-light);
-      padding: 4.5rem 1.25rem 4rem;
+      padding: 4.2rem 1.25rem 3.8rem;
     }
 
     .hero-grid {
@@ -155,7 +155,7 @@
     }
 
     .hero h1 {
-      font-size: clamp(2rem, 4.2vw, 3.1rem);
+      font-size: clamp(2rem, 4.2vw, 3rem);
       line-height: 1.2;
       font-weight: 700;
       margin-bottom: 1rem;
@@ -167,7 +167,7 @@
 
     .hero p {
       color: #cbd5e1;
-      font-size: 1.08rem;
+      font-size: 1.06rem;
       max-width: 600px;
       margin-bottom: 1.75rem;
     }
@@ -183,13 +183,13 @@
       align-items: center;
       justify-content: center;
       gap: 0.5rem;
-      padding: 0.8rem 1.45rem;
+      padding: 0.78rem 1.4rem;
       border-radius: 10px;
       font-weight: 600;
       text-decoration: none;
       border: none;
       cursor: pointer;
-      font-size: 1rem;
+      font-size: 0.98rem;
       transition: transform 0.15s ease, background 0.2s ease;
     }
 
@@ -242,13 +242,13 @@
       padding: 0.75rem 0.9rem;
       border-radius: 10px;
       border-left: 3px solid var(--primary);
-      font-size: 0.96rem;
+      font-size: 0.95rem;
       color: #e2e8f0;
     }
 
     /* Sections */
     section {
-      padding: 4.2rem 1.25rem;
+      padding: 4rem 1.25rem;
     }
 
     .container {
@@ -259,13 +259,13 @@
     .section-header {
       text-align: center;
       max-width: 680px;
-      margin: 0 auto 2.8rem;
+      margin: 0 auto 2.5rem;
     }
 
     .section-header h2 {
       font-size: clamp(1.65rem, 3vw, 2.25rem);
       color: var(--text-dark);
-      margin-bottom: 0.6rem;
+      margin-bottom: 0.55rem;
     }
 
     .section-header p {
@@ -273,7 +273,133 @@
       font-size: 1.02rem;
     }
 
-    /* Services Grid */
+    .soft-bg {
+      background: #e9f6ef;
+    }
+
+    /* Product Filter & Grid */
+    .filter-bar {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 0.65rem;
+      margin-bottom: 2rem;
+    }
+
+    .filter-btn {
+      background: #fff;
+      border: 1px solid #cbd5e1;
+      color: var(--text-dark);
+      padding: 0.5rem 1.1rem;
+      border-radius: 999px;
+      font-family: inherit;
+      font-size: 0.94rem;
+      font-weight: 600;
+      cursor: pointer;
+      transition: all 0.2s ease;
+    }
+
+    .filter-btn.active,
+    .filter-btn:hover {
+      background: var(--primary);
+      border-color: var(--primary);
+      color: #fff;
+    }
+
+    .product-grid {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 1.35rem;
+    }
+
+    .product-card {
+      background: #fff;
+      border: 1px solid #e2e8f0;
+      border-radius: 16px;
+      overflow: hidden;
+      box-shadow: var(--shadow);
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      transition: transform 0.2s ease, border-color 0.2s ease;
+    }
+
+    .product-card:hover {
+      transform: translateY(-4px);
+      border-color: var(--primary);
+    }
+
+    .product-card.hidden {
+      display: none;
+    }
+
+    .product-img-wrap {
+      background: #ffffff;
+      height: 210px;
+      padding: 1rem;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      border-bottom: 1px solid #f1f5f9;
+      position: relative;
+    }
+
+    .product-img-wrap img {
+      max-width: 100%;
+      max-height: 180px;
+      object-fit: contain;
+    }
+
+    .brand-pill {
+      position: absolute;
+      top: 10px;
+      left: 10px;
+      background: #ecfdf5;
+      color: var(--primary-dark);
+      border: 1px solid #a7f3d0;
+      font-size: 0.76rem;
+      font-weight: 700;
+      padding: 0.18rem 0.6rem;
+      border-radius: 6px;
+    }
+
+    .product-body {
+      padding: 1.25rem;
+      display: flex;
+      flex-direction: column;
+      flex-grow: 1;
+      justify-content: space-between;
+    }
+
+    .product-body h3 {
+      font-size: 1.08rem;
+      color: var(--text-dark);
+      margin-bottom: 0.45rem;
+      line-height: 1.35;
+    }
+
+    .product-specs {
+      list-style: none;
+      font-size: 0.88rem;
+      color: var(--text-muted);
+      margin-bottom: 1.15rem;
+      display: grid;
+      gap: 0.3rem;
+    }
+
+    .product-specs li::before {
+      content: "• ";
+      color: var(--primary);
+      font-weight: 700;
+    }
+
+    .btn-sm {
+      padding: 0.62rem 1rem;
+      font-size: 0.92rem;
+      width: 100%;
+    }
+
+    /* Services & Packages Grid */
     .grid-3 {
       display: grid;
       grid-template-columns: repeat(3, 1fr);
@@ -308,21 +434,113 @@
     }
 
     .card h3 {
-      font-size: 1.2rem;
+      font-size: 1.18rem;
       margin-bottom: 0.55rem;
       color: var(--text-dark);
     }
 
     .card p {
       color: var(--text-muted);
-      font-size: 0.97rem;
+      font-size: 0.96rem;
     }
 
-    /* Why Us / Brands Strip */
-    .soft-bg {
-      background: #e9f6ef;
+    /* Packages Section */
+    .package-card {
+      background: #fff;
+      border: 1px solid #d1fae5;
+      border-radius: 18px;
+      padding: 1.85rem;
+      box-shadow: var(--shadow);
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      transition: transform 0.2s ease, border-color 0.2s ease;
     }
 
+    .package-card:hover {
+      transform: translateY(-4px);
+      border-color: var(--primary);
+    }
+
+    .package-card.featured {
+      border: 2px solid var(--primary);
+      background: linear-gradient(180deg, #ffffff 0%, #f0fdf4 100%);
+    }
+
+    .badge-tag {
+      display: inline-block;
+      background: #dcfce7;
+      color: var(--primary-dark);
+      font-size: 0.82rem;
+      font-weight: 700;
+      padding: 0.25rem 0.75rem;
+      border-radius: 999px;
+      margin-bottom: 0.85rem;
+      width: fit-content;
+    }
+
+    .package-card.featured .badge-tag {
+      background: var(--primary);
+      color: #fff;
+    }
+
+    .package-card h3 {
+      font-size: 1.28rem;
+      color: var(--text-dark);
+      margin-bottom: 0.35rem;
+    }
+
+    .package-sub {
+      color: var(--text-muted);
+      font-size: 0.94rem;
+      margin-bottom: 1rem;
+    }
+
+    .price-tag {
+      font-size: 1.5rem;
+      font-weight: 700;
+      color: var(--primary-dark);
+      padding-bottom: 1rem;
+      margin-bottom: 1rem;
+      border-bottom: 1px dashed #cbd5e1;
+    }
+
+    .price-tag span {
+      display: block;
+      font-size: 0.84rem;
+      font-weight: 500;
+      color: var(--text-muted);
+    }
+
+    .pkg-features {
+      list-style: none;
+      display: grid;
+      gap: 0.65rem;
+      margin-bottom: 1.5rem;
+    }
+
+    .pkg-features li {
+      font-size: 0.95rem;
+      color: #334155;
+      display: flex;
+      align-items: flex-start;
+      gap: 0.5rem;
+    }
+
+    .pkg-features li::before {
+      content: "✓";
+      color: var(--primary-dark);
+      font-weight: 700;
+    }
+
+    .package-note {
+      text-align: center;
+      margin-top: 1.75rem;
+      font-size: 0.94rem;
+      color: var(--text-muted);
+    }
+
+    /* Stats */
     .stats-grid {
       display: grid;
       grid-template-columns: repeat(4, 1fr);
@@ -446,6 +664,12 @@
     }
 
     /* Responsive */
+    @media (max-width: 1024px) {
+      .product-grid {
+        grid-template-columns: repeat(2, 1fr);
+      }
+    }
+
     @media (max-width: 900px) {
       .hero-grid,
       .contact-grid,
@@ -478,6 +702,12 @@
         display: flex;
       }
     }
+
+    @media (max-width: 540px) {
+      .product-grid {
+        grid-template-columns: 1fr;
+      }
+    }
   </style>
 </head>
 <body>
@@ -490,9 +720,10 @@
       </a>
       <button class="menu-toggle" id="menuBtn" aria-label="মেনু খুলুন">☰</button>
       <nav id="navMenu">
+        <a href="#products">পণ্যসমূহ</a>
+        <a href="#packages">প্যাকেজসমূহ</a>
         <a href="#services">সেবাসমূহ</a>
-        <a href="#why-us">কেন আমাদের বেছে নেবেন</a>
-        <a href="#contact">যোগাযোগ</a>
+        <a href="#why-us">কেন আমরা</a>
         <a href="#contact" class="nav-cta">কোটেশন নিন</a>
       </nav>
     </div>
@@ -501,75 +732,307 @@
   <section class="hero">
     <div class="hero-grid">
       <div>
-        <div class="pill">● নির্ভরযোগ্য সিকিউরিটি ও আইটি সলিউশন</div>
-        <h1>আপনার বাসা ও প্রতিষ্ঠানের <span>নিরাপত্তা ও স্মার্ট প্রযুক্তি</span></h1>
+        <div class="pill">● সিকিউরিটি, বায়োমেট্রিক ও POS হার্ডওয়্যার সলিউশন</div>
+        <h1>আপনার বাসা, অফিস ও দোকানের <span>স্মার্ট নিরাপত্তা ও প্রযুক্তি</span></h1>
         <p>
-          Green Tech IT Solution সরবরাহ করে আধুনিক CCTV ও IP ক্যামেরা, বায়োমেট্রিক অ্যাটেন্ডেন্স সিস্টেম, অ্যাক্সেস কন্ট্রোল এবং পেশাদার আইটি সাপোর্ট—সাশ্রয়ী বাজেটে ও নির্ভরযোগ্য সার্ভিসে।
+          Green Tech IT Solution সরবরাহ করে Hikvision বায়োমেট্রিক অ্যাটেন্ডেন্স, Eurovision ColorMaster CCTV ক্যামেরা এবং Xprinter ও Rongta POS সলিউশন—ইনস্টলেশন ও নির্ভরযোগ্য আফটার-সেলস সাপোর্টসহ।
         </p>
         <div class="hero-actions">
-          <a href="#contact" class="btn btn-primary">ফ্রি কনসালটেশন নিন</a>
-          <a href="#services" class="btn btn-outline">আমাদের সেবাসমূহ দেখুন</a>
+          <a href="#products" class="btn btn-primary">পণ্যগুলো দেখুন</a>
+          <a href="#contact" class="btn btn-outline">ফ্রি কনসালটেশন নিন</a>
         </div>
       </div>
 
       <div class="hero-card">
-        <h3>আমাদের মূল সমাধানসমূহ</h3>
+        <h3>আমাদের জনপ্রিয় ক্যাটাগরি</h3>
         <ul class="highlight-list">
-          <li><strong>CCTV & IP Camera Setup:</strong> বাসা, অফিস, দোকান ও ফ্যাক্টরির জন্য HD ও IP নজরদারি ব্যবস্থা।</li>
-          <li><strong>Biometric Attendance:</strong> ফিঙ্গারপ্রিন্ট ও ফেস অ্যাটেন্ডেন্স ডিভাইস এবং রিপোর্টিং সাপোর্ট।</li>
-          <li><strong>Access Control & Door Lock:</strong> নিরাপদ প্রবেশ নিয়ন্ত্রণ ও স্মার্ট লক সলিউশন।</li>
+          <li><strong>Biometric & Access Control:</strong> Hikvision ফেস ও ফিঙ্গারপ্রিন্ট অ্যাটেন্ডেন্স টার্মিনাল।</li>
+          <li><strong>ColorMaster CCTV Camera:</strong> বিল্ট-ইন অডিও ও ফুল-কালার নাইট ভিশন ক্যামেরা।</li>
+          <li><strong>POS Billing Hardware:</strong> থার্মাল রিসিট প্রিন্টার ও সিকিউর মেটাল ক্যাশ ড্রয়ার।</li>
         </ul>
       </div>
     </div>
   </section>
 
-  <section id="services">
+  <!-- Products Section -->
+  <section id="products">
     <div class="container">
       <div class="section-header">
-        <h2>আমাদের সেবাসমূহ</h2>
-        <p>ব্যক্তিগত ব্যবহার থেকে শুরু করে কর্পোরেট বা ইন্ডাস্ট্রিয়াল প্রয়োজন—সবক্ষেত্রেই আমরা দিচ্ছি মানসম্মত হার্ডওয়্যার ও টেকনিক্যাল সাপোর্ট।</p>
+        <h2>আমাদের পণ্যসমূহ</h2>
+        <p>অফিস অ্যাটেন্ডেন্স, সিকিউরিটি নজরদারি ও রিটেইল POS বিলিংয়ের জন্য অরিজিনাল ডিভাইসসমূহ।</p>
       </div>
 
-      <div class="grid-3">
-        <div class="card">
-          <div class="icon-box">📷</div>
-          <h3>CCTV ও IP ক্যামেরা সিস্টেম</h3>
-          <p>DVR/NVR কনফিগারেশন, মোবাইল মনিটরিং সেটআপ, ক্যাবলিং ও নিয়মিত মেইনটেন্যান্সসহ সম্পূর্ণ সিসিটিভি সলিউশন।</p>
+      <div class="filter-bar">
+        <button class="filter-btn active" data-filter="all">সকল পণ্য (৮)</button>
+        <button class="filter-btn" data-filter="biometric">বায়োমেট্রিক ও অ্যাক্সেস</button>
+        <button class="filter-btn" data-filter="cctv">CCTV ক্যামেরা</button>
+        <button class="filter-btn" data-filter="pos">POS হার্ডওয়্যার</button>
+      </div>
+
+      <div class="product-grid">
+        <!-- Product 1 -->
+        <div class="product-card" data-category="biometric">
+          <div class="product-img-wrap">
+            <span class="brand-pill">HIKVISION</span>
+            <img src="hikvision-face-finger.jpg" alt="Hikvision Face & Fingerprint Attendance" onerror="this.src='https://placehold.co/300x220/ecfdf5/059669?text=Hikvision+Face+%26+Finger'">
+          </div>
+          <div class="product-body">
+            <div>
+              <h3>Hikvision Face & Fingerprint Terminal</h3>
+              <ul class="product-specs">
+                <li>ফেস রিকগনিশন ও অপটিক্যাল ফিঙ্গারপ্রিন্ট</li>
+                <li>বিল্ট-ইন RFID কার্ড রিডার ও LCD ডিসপ্লে</li>
+                <li>অফিস ও প্রতিষ্ঠানের অ্যাটেন্ডেন্সের জন্য আদর্শ</li>
+              </ul>
+            </div>
+            <a href="#contact" class="btn btn-primary btn-sm select-item" data-item="Hikvision Face & Fingerprint Terminal">দাম ও কোটেশন নিন</a>
+          </div>
         </div>
 
-        <div class="card">
-          <div class="icon-box">🖐️</div>
-          <h3>বায়োমেট্রিক অ্যাটেন্ডেন্স</h3>
-          <p>অফিস, স্কুল ও প্রতিষ্ঠানের কর্মীদের হাজিরা ব্যবস্থাপনার জন্য নির্ভুল বায়োমেট্রিক ডিভাইস ইনস্টলেশন ও সেটআপ।</p>
+        <!-- Product 2 -->
+        <div class="product-card" data-category="biometric">
+          <div class="product-img-wrap">
+            <span class="brand-pill">HIKVISION</span>
+            <img src="hikvision-fingerprint.jpg" alt="Hikvision Fingerprint & Card Attendance" onerror="this.src='https://placehold.co/300x220/ecfdf5/059669?text=Hikvision+Fingerprint'">
+          </div>
+          <div class="product-body">
+            <div>
+              <h3>Hikvision Fingerprint & Card Attendance</h3>
+              <ul class="product-specs">
+                <li>হাই-স্পিড ফিঙ্গারপ্রিন্ট ও পিন ভেরিফিকেশন</li>
+                <li>RFID কার্ড সাপোর্ট ও কালার স্ক্রিন</li>
+                <li>সহজ Excel রিপোর্ট ও সফটওয়্যার সাপোর্ট</li>
+              </ul>
+            </div>
+            <a href="#contact" class="btn btn-primary btn-sm select-item" data-item="Hikvision Fingerprint & Card Attendance">দাম ও কোটেশন নিন</a>
+          </div>
         </div>
 
-        <div class="card">
-          <div class="icon-box">🔐</div>
-          <h3>অ্যাক্সেস কন্ট্রোল সলিউশন</h3>
-          <p>কার্ড, পিন বা বায়োমেট্রিক অ্যাক্সেস কন্ট্রোল ও ডোর লক সিস্টেমের মাধ্যমে সংবেদনশীল জায়গার বাড়তি নিরাপত্তা।</p>
+        <!-- Product 3 -->
+        <div class="product-card" data-category="biometric">
+          <div class="product-img-wrap">
+            <span class="brand-pill">HIKVISION</span>
+            <img src="hikvision-face-terminal.jpg" alt="Hikvision MinMoe Face Recognition Terminal" onerror="this.src='https://placehold.co/300x220/ecfdf5/059669?text=Hikvision+MinMoe+Face'">
+          </div>
+          <div class="product-body">
+            <div>
+              <h3>Hikvision MinMoe Face Access Terminal</h3>
+              <ul class="product-specs">
+                <li>ডুয়াল-লেন্স টাচলেস ফেস রিকগনিশন</li>
+                <li>বড় টাচস্ক্রিন ডিসপ্লে ও কার্ড রিডার</li>
+                <li>অ্যাক্সেস কন্ট্রোল ও ডোর লক ইন্টিগ্রেশন</li>
+              </ul>
+            </div>
+            <a href="#contact" class="btn btn-primary btn-sm select-item" data-item="Hikvision MinMoe Face Access Terminal">দাম ও কোটেশন নিন</a>
+          </div>
         </div>
 
-        <div class="card">
-          <div class="icon-box">🌐</div>
-          <h3>নেটওয়ার্কিং ও রাউটার সেটআপ</h3>
-          <p>অফিস ও প্রতিষ্ঠানের জন্য স্থিতিশীল LAN/Wi-Fi নেটওয়ার্ক ডিজাইন, সুইচ ও রাউটার কনফিগারেশন।</p>
+        <!-- Product 4 -->
+        <div class="product-card" data-category="cctv">
+          <div class="product-img-wrap">
+            <span class="brand-pill">EUROVISION</span>
+            <img src="eurovision-bullet.jpg" alt="Eurovision ColorMaster Bullet Camera" onerror="this.src='https://placehold.co/300x220/ecfdf5/059669?text=Eurovision+Bullet+Cam'">
+          </div>
+          <div class="product-body">
+            <div>
+              <h3>Eurovision ColorMaster Bullet Camera</h3>
+              <ul class="product-specs">
+                <li>২৪/৭ ফুল-কালার নাইট ভিশন LED</li>
+                <li>বিল্ট-ইন মাইক্রোফোন (স্পষ্ট অডিও রেকর্ডিং)</li>
+                <li>আউটডোর ওয়েদারপ্রুফ বডি</li>
+              </ul>
+            </div>
+            <a href="#contact" class="btn btn-primary btn-sm select-item" data-item="Eurovision ColorMaster Bullet Camera">দাম ও কোটেশন নিন</a>
+          </div>
         </div>
 
-        <div class="card">
-          <div class="icon-box">🛠️</div>
-          <h3>হার্ডওয়্যার ও সফটওয়্যার সাপোর্ট</h3>
-          <p>সিস্টেম ট্রাবলশুটিং, ডিভাইস কনফিগারেশন এবং দ্রুত আফটার-সেলস টেকনিক্যাল সহায়তা।</p>
+        <!-- Product 5 -->
+        <div class="product-card" data-category="cctv">
+          <div class="product-img-wrap">
+            <span class="brand-pill">EUROVISION</span>
+            <img src="eurovision-dome.jpg" alt="Eurovision ColorMaster Dome Camera" onerror="this.src='https://placehold.co/300x220/ecfdf5/059669?text=Eurovision+Dome+Cam'">
+          </div>
+          <div class="product-body">
+            <div>
+              <h3>Eurovision ColorMaster Dome Camera</h3>
+              <ul class="product-specs">
+                <li>ColorMaster ফুল-কালার ভিডিও কোয়ালিটি</li>
+                <li>বিল্ট-ইন অডিও মাইক্রোফোন সাপোর্ট</li>
+                <li>অফিস, দোকান ও বাসার ইনডোরের জন্য উপযোগী</li>
+              </ul>
+            </div>
+            <a href="#contact" class="btn btn-primary btn-sm select-item" data-item="Eurovision ColorMaster Dome Camera">দাম ও কোটেশন নিন</a>
+          </div>
         </div>
 
-        <div class="card">
-          <div class="icon-box">📋</div>
-          <h3>কাস্টম প্রজেক্ট ও কোটেশন</h3>
-          <p>আপনার সাইটের ভিজিট ও প্রয়োজন অনুযায়ী সাশ্রয়ী এবং স্বচ্ছ প্রাইস কোটেশন প্রদান।</p>
+        <!-- Product 6 -->
+        <div class="product-card" data-category="pos">
+          <div class="product-img-wrap">
+            <span class="brand-pill">XPRINTER</span>
+            <img src="xprinter-pos.jpg" alt="Xprinter Thermal POS Receipt Printer" onerror="this.src='https://placehold.co/300x220/ecfdf5/059669?text=Xprinter+POS+Printer'">
+          </div>
+          <div class="product-body">
+            <div>
+              <h3>Xprinter Thermal POS Receipt Printer</h3>
+              <ul class="product-specs">
+                <li>হাই-স্পিড থার্মাল রিসিট প্রিন্টিং</li>
+                <li>অটো-কাটার ও ক্যাশ ড্রয়ার পোর্ট সাপোর্ট</li>
+                <li>সুপারশপ, রেস্টুরেন্ট ও ফার্মেসির জন্য আদর্শ</li>
+              </ul>
+            </div>
+            <a href="#contact" class="btn btn-primary btn-sm select-item" data-item="Xprinter Thermal POS Receipt Printer">দাম ও কোটেশন নিন</a>
+          </div>
+        </div>
+
+        <!-- Product 7 -->
+        <div class="product-card" data-category="pos">
+          <div class="product-img-wrap">
+            <span class="brand-pill">RONGTA</span>
+            <img src="rongta-pos.jpg" alt="Rongta POS Thermal Receipt Printer" onerror="this.src='https://placehold.co/300x220/ecfdf5/059669?text=Rongta+POS+Printer'">
+          </div>
+          <div class="product-body">
+            <div>
+              <h3>Rongta POS Thermal Receipt Printer</h3>
+              <ul class="product-specs">
+                <li>কমপ্যাক্ট ও টেকসই ডিজাইন</li>
+                <li>ইংক বা রিবন ছাড়াই দ্রুত রিসিট প্রিন্ট</li>
+                <li>USB / LAN কানেক্টিভিটি ও সহজ ড্রাইভার</li>
+              </ul>
+            </div>
+            <a href="#contact" class="btn btn-primary btn-sm select-item" data-item="Rongta POS Thermal Receipt Printer">দাম ও কোটেশন নিন</a>
+          </div>
+        </div>
+
+        <!-- Product 8 -->
+        <div class="product-card" data-category="pos">
+          <div class="product-img-wrap">
+            <span class="brand-pill">POS HARDWARE</span>
+            <img src="cash-drawer.jpg" alt="Heavy Duty Metal POS Cash Drawer" onerror="this.src='https://placehold.co/300x220/ecfdf5/059669?text=Metal+Cash+Drawer'">
+          </div>
+          <div class="product-body">
+            <div>
+              <h3>Heavy-Duty Metal POS Cash Drawer</h3>
+              <ul class="product-specs">
+                <li>মজবুত স্টিল বডি ও সিকিউরিটি কী-লক</li>
+                <li>নোট ও কয়েনের জন্য আলাদা কম্পার্টমেন্ট</li>
+                <li>POS প্রিন্টারের সাথে অটো-ওপেন সাপোর্ট</li>
+              </ul>
+            </div>
+            <a href="#contact" class="btn btn-primary btn-sm select-item" data-item="Heavy-Duty Metal POS Cash Drawer">দাম ও কোটেশন নিন</a>
+          </div>
         </div>
       </div>
     </div>
   </section>
 
+  <!-- Packages Section -->
+  <section id="packages" class="soft-bg">
+    <div class="container">
+      <div class="section-header">
+        <h2>সিসিটিভি, বায়োমেট্রিক ও POS প্যাকেজ</h2>
+        <p>বাসা, দোকান, অফিস ও কারখানার জন্য রেডিমেড ও কাস্টমাইজযোগ্য প্যাকেজ।</p>
+      </div>
+
+      <div class="grid-3">
+        <!-- Package 1 -->
+        <div class="package-card">
+          <div>
+            <span class="badge-tag">সিসিটিভি স্টার্টার প্যাক</span>
+            <h3>৪ ক্যামেরা ColorMaster প্যাকেজ</h3>
+            <p class="package-sub">বাসা, ফ্ল্যাট ও ছোট দোকানের জন্য আদর্শ</p>
+            <div class="price-tag">
+              কাস্টম কোটেশন
+              <span>হার্ডওয়্যার + ইনস্টলেশন সাপোর্ট</span>
+            </div>
+            <ul class="pkg-features">
+              <li>৪টি Eurovision ColorMaster অডিও ক্যামেরা</li>
+              <li>৪ চ্যানেল DVR / NVR ইউনিট</li>
+              <li>সার্ভেইল্যান্স হার্ডডিস্ক ও পাওয়ার অ্যাডাপ্টার</li>
+              <li>মোবাইল অ্যাপে লাইভ ভিউ ও অডিও সেটআপ</li>
+              <li>স্ট্যান্ডার্ড ক্যাবলিং ও ইনস্টলেশন</li>
+            </ul>
+          </div>
+          <a href="#contact" class="btn btn-primary select-item" data-item="৪ ক্যামেরা ColorMaster প্যাকেজ">এই প্যাকেজের দাম জানুন</a>
+        </div>
+
+        <!-- Package 2 -->
+        <div class="package-card featured">
+          <div>
+            <span class="badge-tag">জনপ্রিয় অফিস প্যাক</span>
+            <h3>Hikvision বায়োমেট্রিক প্যাক</h3>
+            <p class="package-sub">অফিস, স্কুল ও প্রতিষ্ঠানের কর্মী হাজিরার জন্য</p>
+            <div class="price-tag">
+              কাস্টম কোটেশন
+              <span>ডিভাইস + সফটওয়্যার কনফিগারেশন</span>
+            </div>
+            <ul class="pkg-features">
+              <li>Hikvision ফেস/ফিঙ্গারপ্রিন্ট ও RFID ডিভাইস</li>
+              <li>হাই-স্পিড রিকগনিশন ও বড় ইউজার ক্যাপাসিটি</li>
+              <li>অ্যাটেন্ডেন্স সফটওয়্যার ও Excel রিপোর্ট সেটআপ</li>
+              <li>নেটওয়ার্ক ও টাইম-শিফট কনফিগারেশন</li>
+              <li>অন-সাইট ইনস্টলেশন ও ইউজার ট্রেনিং</li>
+            </ul>
+          </div>
+          <a href="#contact" class="btn btn-primary select-item" data-item="Hikvision বায়োমেট্রিক অ্যাটেন্ডেন্স প্যাক">এই প্যাকেজের দাম জানুন</a>
+        </div>
+
+        <!-- Package 3 -->
+        <div class="package-card">
+          <div>
+            <span class="badge-tag">রিটেইল শপ কম্বো</span>
+            <h3>POS বিলিং + সিকিউরিটি প্যাক</h3>
+            <p class="package-sub">সুপারশপ, শো-রুম ও রেস্টুরেন্টের জন্য</p>
+            <div class="price-tag">
+              কাস্টম কোটেশন
+              <span>কমপ্লিট শপ সেটআপ</span>
+            </div>
+            <ul class="pkg-features">
+              <li>Xprinter বা Rongta থার্মাল রিসিট প্রিন্টার</li>
+              <li>হেভি-ডিউটি মেটাল POS ক্যাশ ড্রয়ার</li>
+              <li>দোকানের জন্য ColorMaster অডিও CCTV সেটআপ</li>
+              <li>ড্রাইভার ইনস্টলেশন ও বিলিং টেস্ট সাপোর্ট</li>
+              <li>প্রায়োরিটি টেকনিক্যাল ও মেইনটেন্যান্স সাপোর্ট</li>
+            </ul>
+          </div>
+          <a href="#contact" class="btn btn-primary select-item" data-item="POS বিলিং + সিকিউরিটি কম্বো প্যাক">এই প্যাকেজের দাম জানুন</a>
+        </div>
+      </div>
+
+      <p class="package-note">* ক্যাবল দৈর্ঘ্য, ক্যামেরার সংখ্যা ও চাহিদা অনুযায়ী যেকোনো প্যাকেজ কাস্টমাইজ করা যায়।</p>
+    </div>
+  </section>
+
+  <!-- Services Section -->
+  <section id="services">
+    <div class="container">
+      <div class="section-header">
+        <h2>আমাদের সেবাসমূহ</h2>
+        <p>পণ্য সরবরাহের পাশাপাশি আমরা দিচ্ছি পরিচ্ছন্ন ইনস্টলেশন ও টেকনিক্যাল সাপোর্ট।</p>
+      </div>
+
+      <div class="grid-3">
+        <div class="card">
+          <div class="icon-box">📷</div>
+          <h3>CCTV ও IP ক্যামেরা ইনস্টলেশন</h3>
+          <p>DVR/NVR কনফিগারেশন, মোবাইল মনিটরিং সেটআপ, ক্যাবলিং ও নিয়মিত মেইনটেন্যান্স সাপোর্ট।</p>
+        </div>
+
+        <div class="card">
+          <div class="icon-box">🖐️</div>
+          <h3>বায়োমেট্রিক ও অ্যাক্সেস কন্ট্রোল</h3>
+          <p>Hikvision অ্যাটেন্ডেন্স ডিভাইস ও স্মার্ট ডোর-লক সিস্টেম সেটআপ এবং সফটওয়্যার ট্রেনিং।</p>
+        </div>
+
+        <div class="card">
+          <div class="icon-box">🧾</div>
+          <h3>POS সিস্টেম ও আইটি সাপোর্ট</h3>
+          <p>রিসিট প্রিন্টার, ক্যাশ ড্রয়ার, নেটওয়ার্কিং ও দ্রুত অন-সাইট টেকনিক্যাল ট্রাবলশুটিং।</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Why Us -->
   <section id="why-us" class="soft-bg">
     <div class="container">
       <div class="section-header">
@@ -580,7 +1043,7 @@
       <div class="stats-grid">
         <div class="stat-box">
           <strong>১০০%</strong>
-          <span>কোয়ালিটি চেকড ডিভাইস</span>
+          <span>অরিজিনাল ও টেস্টেড পণ্য</span>
         </div>
         <div class="stat-box">
           <strong>দ্রুত</strong>
@@ -588,34 +1051,35 @@
         </div>
         <div class="stat-box">
           <strong>স্বচ্ছ</strong>
-          <span>বাজেট ও প্রাইসিং</span>
+          <span>বাজেট ও কোটেশন</span>
         </div>
         <div class="stat-box">
           <strong>নির্ভরযোগ্য</strong>
-          <span>টেকনিক্যাল সাপোর্ট</span>
+          <span>আফটার-সেলস সাপোর্ট</span>
         </div>
       </div>
     </div>
   </section>
 
+  <!-- Contact Section -->
   <section id="contact">
     <div class="container">
       <div class="section-header">
         <h2>যোগাযোগ ও কোটেশনের অনুরোধ</h2>
-        <p>আপনার প্রয়োজনীয় সেবা বা ডিভাইসের তথ্য পাঠান—আমরা দ্রুত আপনার সাথে যোগাযোগ করব।</p>
+        <p>আপনার পছন্দের পণ্য বা প্যাকেজের তথ্য পাঠান—আমরা দ্রুত আপনার সাথে যোগাযোগ করব।</p>
       </div>
 
       <div class="contact-grid">
         <div class="contact-info-card">
           <h3>সরাসরি কথা বলুন</h3>
-          <p>নতুন ইনস্টলেশন, আপগ্রেড বা প্রজেক্ট কোটেশনের জন্য নিচের তথ্য ব্যবহার করে যোগাযোগ করতে পারেন।</p>
+          <p>নতুন ইনস্টলেশন, ডিভাইস অর্ডার বা প্রজেক্ট কোটেশনের জন্য নিচের তথ্য ব্যবহার করে যোগাযোগ করতে পারেন।</p>
 
           <div class="info-item">
             <strong>প্রতিষ্ঠান</strong>
             Green Tech IT Solution
           </div>
           <div class="info-item">
-            <strong>ফোন / হটলাইন</strong>
+            <strong>ফোন / WhatsApp</strong>
             +880 1764-376296
           </div>
           <div class="info-item">
@@ -640,19 +1104,26 @@
           </div>
 
           <div class="form-group">
-            <label for="service">কোন সেবাটি প্রয়োজন?</label>
+            <label for="service">পণ্য বা প্যাকেজ নির্বাচন করুন</label>
             <select id="service" name="service">
-              <option value="CCTV / IP Camera">CCTV / IP ক্যামেরা সিস্টেম</option>
-              <option value="Biometric Attendance">বায়োমেট্রিক অ্যাটেন্ডেন্স</option>
-              <option value="Access Control">অ্যাক্সেস কন্ট্রোল / ডোর লক</option>
-              <option value="Networking & IT Support">নেটওয়ার্কিং ও আইটি সাপোর্ট</option>
-              <option value="Other">অন্যান্য</option>
+              <option value="Hikvision Face & Fingerprint Terminal">Hikvision Face & Fingerprint Terminal</option>
+              <option value="Hikvision Fingerprint & Card Attendance">Hikvision Fingerprint & Card Attendance</option>
+              <option value="Hikvision MinMoe Face Access Terminal">Hikvision MinMoe Face Access Terminal</option>
+              <option value="Eurovision ColorMaster Bullet Camera">Eurovision ColorMaster Bullet Camera</option>
+              <option value="Eurovision ColorMaster Dome Camera">Eurovision ColorMaster Dome Camera</option>
+              <option value="Xprinter Thermal POS Receipt Printer">Xprinter Thermal POS Receipt Printer</option>
+              <option value="Rongta POS Thermal Receipt Printer">Rongta POS Thermal Receipt Printer</option>
+              <option value="Heavy-Duty Metal POS Cash Drawer">Heavy-Duty Metal POS Cash Drawer</option>
+              <option value="৪ ক্যামেরা ColorMaster প্যাকেজ">৪ ক্যামেরা ColorMaster প্যাকেজ</option>
+              <option value="Hikvision বায়োমেট্রিক অ্যাটেন্ডেন্স প্যাক">Hikvision বায়োমেট্রিক অ্যাটেন্ডেন্স প্যাক</option>
+              <option value="POS বিলিং + সিকিউরিটি কম্বো প্যাক">POS বিলিং + সিকিউরিটি কম্বো প্যাক</option>
+              <option value="অন্যান্য / কাস্টম প্রজেক্ট">অন্যান্য / কাস্টম প্রজেক্ট</option>
             </select>
           </div>
 
           <div class="form-group">
-            <label for="message">বিস্তারিত তথ্য (লোকেশন ও ডিভাইসের সংখ্যা)</label>
-            <textarea id="message" name="message" rows="4" placeholder="আপনার প্রয়োজন বা লোকেশন সম্পর্কে সংক্ষেপে লিখুন..."></textarea>
+            <label for="message">বিস্তারিত তথ্য (পরিমাণ ও লোকেশন)</label>
+            <textarea id="message" name="message" rows="4" placeholder="কয়টি ডিভাইস লাগবে বা আপনার লোকেশন কোথায় তা লিখুন..."></textarea>
           </div>
 
           <button type="submit" class="btn btn-primary" style="width: 100%;">অনুরোধ পাঠান</button>
@@ -682,7 +1153,38 @@
     // Dynamic year
     document.getElementById('year').textContent = new Date().getFullYear();
 
-    // Form submission handler (prepares WhatsApp/Email summary)
+    // Product Category Filter
+    const filterBtns = document.querySelectorAll('.filter-btn');
+    const productCards = document.querySelectorAll('.product-card');
+
+    filterBtns.forEach(btn => {
+      btn.addEventListener('click', () => {
+        filterBtns.forEach(b => b.classList.remove('active'));
+        btn.classList.add('active');
+        const category = btn.getAttribute('data-filter');
+
+        productCards.forEach(card => {
+          if (category === 'all' || card.getAttribute('data-category') === category) {
+            card.classList.remove('hidden');
+          } else {
+            card.classList.add('hidden');
+          }
+        });
+      });
+    });
+
+    // Auto-select product or package in contact form
+    const serviceSelect = document.getElementById('service');
+    document.querySelectorAll('.select-item').forEach(btn => {
+      btn.addEventListener('click', () => {
+        const chosenItem = btn.getAttribute('data-item');
+        if (chosenItem) {
+          serviceSelect.value = chosenItem;
+        }
+      });
+    });
+
+    // Form submission handler
     const quoteForm = document.getElementById('quoteForm');
     const formStatus = document.getElementById('formStatus');
 
@@ -690,10 +1192,10 @@
       e.preventDefault();
       const name = document.getElementById('name').value.trim();
       const phone = document.getElementById('phone').value.trim();
-      const service = document.getElementById('service').value;
+      const service = serviceSelect.value;
       const message = document.getElementById('message').value.trim();
 
-      const summary = `নাম: ${name}\nফোন: ${phone}\nসেবা: ${service}\nবিস্তারিত: ${message || 'নেই'}`;
+      const summary = `নাম: ${name}\nফোন: ${phone}\nপণ্য/প্যাকেজ: ${service}\nবিস্তারিত: ${message || 'নেই'}`;
       const waUrl = `https://wa.me/8801764376296?text=${encodeURIComponent(summary)}`;
 
       formStatus.innerHTML = `ধন্যবাদ ${name}! আপনার তথ্য তৈরি হয়েছে। <a href="${waUrl}" target="_blank" style="color:#047857; text-decoration:underline;">WhatsApp-এ সরাসরি পাঠাতে এখানে ক্লিক করুন</a>।`;
@@ -701,4 +1203,4 @@
     });
   </script>
 </body>
-</html>
+  </html>
