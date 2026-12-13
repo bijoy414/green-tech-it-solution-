@@ -1,0 +1,704 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Green Tech IT Solution | সিকিউরিটি ও আইটি সলিউশন</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Hind+Siliguri:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --bg-dark: #07130f;
+      --bg-card: #0e221b;
+      --bg-light: #f4f9f6;
+      --primary: #10b981;
+      --primary-dark: #059669;
+      --accent: #34d399;
+      --text-dark: #0f172a;
+      --text-muted: #475569;
+      --text-light: #f8fafc;
+      --border: #d1fae5;
+      --shadow: 0 12px 30px rgba(6, 78, 59, 0.08);
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      font-family: 'Hind Siliguri', 'Plus Jakarta Sans', sans-serif;
+      background-color: var(--bg-light);
+      color: var(--text-dark);
+      line-height: 1.65;
+    }
+
+    /* Navbar */
+    header {
+      position: sticky;
+      top: 0;
+      z-index: 1000;
+      background: rgba(7, 19, 15, 0.92);
+      backdrop-filter: blur(10px);
+      border-bottom: 1px solid rgba(16, 185, 129, 0.2);
+    }
+
+    .nav-container {
+      max-width: 1180px;
+      margin: 0 auto;
+      padding: 0.9rem 1.25rem;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 1rem;
+    }
+
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 0.65rem;
+      text-decoration: none;
+      color: var(--text-light);
+      font-weight: 700;
+      font-size: 1.15rem;
+    }
+
+    .brand-badge {
+      width: 38px;
+      height: 38px;
+      border-radius: 10px;
+      background: linear-gradient(135deg, var(--primary), #047857);
+      display: grid;
+      place-items: center;
+      font-weight: 800;
+      color: #fff;
+      font-size: 1rem;
+      box-shadow: 0 4px 14px rgba(16, 185, 129, 0.35);
+    }
+
+    nav {
+      display: flex;
+      align-items: center;
+      gap: 1.5rem;
+    }
+
+    nav a {
+      color: #cbd5e1;
+      text-decoration: none;
+      font-weight: 500;
+      font-size: 0.98rem;
+      transition: color 0.2s ease;
+    }
+
+    nav a:hover {
+      color: var(--accent);
+    }
+
+    .nav-cta {
+      background: var(--primary);
+      color: #fff !important;
+      padding: 0.5rem 1.1rem;
+      border-radius: 8px;
+      font-weight: 600 !important;
+    }
+
+    .nav-cta:hover {
+      background: var(--primary-dark);
+    }
+
+    .menu-toggle {
+      display: none;
+      background: none;
+      border: 1px solid rgba(255, 255, 255, 0.2);
+      color: #fff;
+      padding: 0.4rem 0.7rem;
+      border-radius: 6px;
+      font-size: 1.1rem;
+      cursor: pointer;
+    }
+
+    /* Hero Section */
+    .hero {
+      background: radial-gradient(circle at top right, rgba(16, 185, 129, 0.22), transparent 45%),
+                  linear-gradient(160deg, var(--bg-dark) 0%, #0b241c 100%);
+      color: var(--text-light);
+      padding: 4.5rem 1.25rem 4rem;
+    }
+
+    .hero-grid {
+      max-width: 1180px;
+      margin: 0 auto;
+      display: grid;
+      grid-template-columns: 1.25fr 0.9fr;
+      gap: 2.5rem;
+      align-items: center;
+    }
+
+    .pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.45rem;
+      background: rgba(16, 185, 129, 0.14);
+      border: 1px solid rgba(52, 211, 153, 0.35);
+      color: var(--accent);
+      padding: 0.35rem 0.9rem;
+      border-radius: 999px;
+      font-size: 0.88rem;
+      font-weight: 600;
+      margin-bottom: 1rem;
+    }
+
+    .hero h1 {
+      font-size: clamp(2rem, 4.2vw, 3.1rem);
+      line-height: 1.2;
+      font-weight: 700;
+      margin-bottom: 1rem;
+    }
+
+    .hero h1 span {
+      color: var(--accent);
+    }
+
+    .hero p {
+      color: #cbd5e1;
+      font-size: 1.08rem;
+      max-width: 600px;
+      margin-bottom: 1.75rem;
+    }
+
+    .hero-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.9rem;
+    }
+
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 0.5rem;
+      padding: 0.8rem 1.45rem;
+      border-radius: 10px;
+      font-weight: 600;
+      text-decoration: none;
+      border: none;
+      cursor: pointer;
+      font-size: 1rem;
+      transition: transform 0.15s ease, background 0.2s ease;
+    }
+
+    .btn:hover {
+      transform: translateY(-1px);
+    }
+
+    .btn-primary {
+      background: var(--primary);
+      color: #fff;
+    }
+
+    .btn-primary:hover {
+      background: var(--primary-dark);
+    }
+
+    .btn-outline {
+      background: transparent;
+      color: #fff;
+      border: 1px solid rgba(255, 255, 255, 0.25);
+    }
+
+    .btn-outline:hover {
+      border-color: var(--accent);
+      color: var(--accent);
+    }
+
+    .hero-card {
+      background: var(--bg-card);
+      border: 1px solid rgba(52, 211, 153, 0.22);
+      border-radius: 18px;
+      padding: 1.6rem;
+      box-shadow: 0 20px 45px rgba(0, 0, 0, 0.35);
+    }
+
+    .hero-card h3 {
+      color: var(--accent);
+      font-size: 1.15rem;
+      margin-bottom: 1rem;
+    }
+
+    .highlight-list {
+      list-style: none;
+      display: grid;
+      gap: 0.85rem;
+    }
+
+    .highlight-list li {
+      background: rgba(255, 255, 255, 0.04);
+      padding: 0.75rem 0.9rem;
+      border-radius: 10px;
+      border-left: 3px solid var(--primary);
+      font-size: 0.96rem;
+      color: #e2e8f0;
+    }
+
+    /* Sections */
+    section {
+      padding: 4.2rem 1.25rem;
+    }
+
+    .container {
+      max-width: 1180px;
+      margin: 0 auto;
+    }
+
+    .section-header {
+      text-align: center;
+      max-width: 680px;
+      margin: 0 auto 2.8rem;
+    }
+
+    .section-header h2 {
+      font-size: clamp(1.65rem, 3vw, 2.25rem);
+      color: var(--text-dark);
+      margin-bottom: 0.6rem;
+    }
+
+    .section-header p {
+      color: var(--text-muted);
+      font-size: 1.02rem;
+    }
+
+    /* Services Grid */
+    .grid-3 {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 1.5rem;
+    }
+
+    .card {
+      background: #fff;
+      border: 1px solid #e2e8f0;
+      border-radius: 16px;
+      padding: 1.65rem;
+      box-shadow: var(--shadow);
+      transition: transform 0.2s ease, border-color 0.2s ease;
+    }
+
+    .card:hover {
+      transform: translateY(-4px);
+      border-color: var(--primary);
+    }
+
+    .icon-box {
+      width: 48px;
+      height: 48px;
+      border-radius: 12px;
+      background: #ecfdf5;
+      color: var(--primary-dark);
+      display: grid;
+      place-items: center;
+      font-size: 1.35rem;
+      font-weight: 700;
+      margin-bottom: 1rem;
+    }
+
+    .card h3 {
+      font-size: 1.2rem;
+      margin-bottom: 0.55rem;
+      color: var(--text-dark);
+    }
+
+    .card p {
+      color: var(--text-muted);
+      font-size: 0.97rem;
+    }
+
+    /* Why Us / Brands Strip */
+    .soft-bg {
+      background: #e9f6ef;
+    }
+
+    .stats-grid {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 1.25rem;
+      margin-top: 2rem;
+    }
+
+    .stat-box {
+      background: #fff;
+      border-radius: 14px;
+      padding: 1.4rem;
+      text-align: center;
+      border: 1px solid var(--border);
+    }
+
+    .stat-box strong {
+      display: block;
+      font-size: 1.65rem;
+      color: var(--primary-dark);
+    }
+
+    .stat-box span {
+      color: var(--text-muted);
+      font-size: 0.94rem;
+    }
+
+    /* Contact & Quote Section */
+    .contact-grid {
+      display: grid;
+      grid-template-columns: 1fr 1.15fr;
+      gap: 2rem;
+      align-items: start;
+    }
+
+    .contact-info-card {
+      background: var(--bg-dark);
+      color: var(--text-light);
+      padding: 2rem;
+      border-radius: 18px;
+    }
+
+    .contact-info-card h3 {
+      font-size: 1.4rem;
+      color: var(--accent);
+      margin-bottom: 0.75rem;
+    }
+
+    .contact-info-card p {
+      color: #cbd5e1;
+      margin-bottom: 1.4rem;
+    }
+
+    .info-item {
+      margin-bottom: 1rem;
+      font-size: 0.98rem;
+    }
+
+    .info-item strong {
+      color: var(--accent);
+      display: block;
+      font-size: 0.88rem;
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+    }
+
+    form {
+      background: #fff;
+      padding: 2rem;
+      border-radius: 18px;
+      border: 1px solid #e2e8f0;
+      box-shadow: var(--shadow);
+    }
+
+    .form-group {
+      margin-bottom: 1.1rem;
+    }
+
+    label {
+      display: block;
+      font-weight: 600;
+      margin-bottom: 0.4rem;
+      font-size: 0.95rem;
+    }
+
+    input, select, textarea {
+      width: 100%;
+      padding: 0.75rem 0.9rem;
+      border: 1px solid #cbd5e1;
+      border-radius: 10px;
+      font-family: inherit;
+      font-size: 0.98rem;
+      background: #f8fafc;
+    }
+
+    input:focus, select:focus, textarea:focus {
+      outline: none;
+      border-color: var(--primary);
+      background: #fff;
+    }
+
+    .form-status {
+      margin-top: 0.9rem;
+      font-size: 0.95rem;
+      font-weight: 600;
+      color: var(--primary-dark);
+      min-height: 1.4rem;
+    }
+
+    /* Footer */
+    footer {
+      background: var(--bg-dark);
+      color: #94a3b8;
+      text-align: center;
+      padding: 1.6rem 1.25rem;
+      font-size: 0.93rem;
+      border-top: 1px solid rgba(255, 255, 255, 0.08);
+    }
+
+    footer span {
+      color: var(--accent);
+    }
+
+    /* Responsive */
+    @media (max-width: 900px) {
+      .hero-grid,
+      .contact-grid,
+      .grid-3 {
+        grid-template-columns: 1fr;
+      }
+
+      .stats-grid {
+        grid-template-columns: repeat(2, 1fr);
+      }
+
+      .menu-toggle {
+        display: block;
+      }
+
+      nav {
+        display: none;
+        position: absolute;
+        top: 100%;
+        left: 0;
+        right: 0;
+        background: var(--bg-dark);
+        flex-direction: column;
+        padding: 1rem 1.25rem 1.5rem;
+        gap: 1rem;
+        border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+      }
+
+      nav.open {
+        display: flex;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <div class="nav-container">
+      <a href="#" class="brand">
+        <span class="brand-badge">GT</span>
+        <span>Green Tech IT Solution</span>
+      </a>
+      <button class="menu-toggle" id="menuBtn" aria-label="মেনু খুলুন">☰</button>
+      <nav id="navMenu">
+        <a href="#services">সেবাসমূহ</a>
+        <a href="#why-us">কেন আমাদের বেছে নেবেন</a>
+        <a href="#contact">যোগাযোগ</a>
+        <a href="#contact" class="nav-cta">কোটেশন নিন</a>
+      </nav>
+    </div>
+  </header>
+
+  <section class="hero">
+    <div class="hero-grid">
+      <div>
+        <div class="pill">● নির্ভরযোগ্য সিকিউরিটি ও আইটি সলিউশন</div>
+        <h1>আপনার বাসা ও প্রতিষ্ঠানের <span>নিরাপত্তা ও স্মার্ট প্রযুক্তি</span></h1>
+        <p>
+          Green Tech IT Solution সরবরাহ করে আধুনিক CCTV ও IP ক্যামেরা, বায়োমেট্রিক অ্যাটেন্ডেন্স সিস্টেম, অ্যাক্সেস কন্ট্রোল এবং পেশাদার আইটি সাপোর্ট—সাশ্রয়ী বাজেটে ও নির্ভরযোগ্য সার্ভিসে।
+        </p>
+        <div class="hero-actions">
+          <a href="#contact" class="btn btn-primary">ফ্রি কনসালটেশন নিন</a>
+          <a href="#services" class="btn btn-outline">আমাদের সেবাসমূহ দেখুন</a>
+        </div>
+      </div>
+
+      <div class="hero-card">
+        <h3>আমাদের মূল সমাধানসমূহ</h3>
+        <ul class="highlight-list">
+          <li><strong>CCTV & IP Camera Setup:</strong> বাসা, অফিস, দোকান ও ফ্যাক্টরির জন্য HD ও IP নজরদারি ব্যবস্থা।</li>
+          <li><strong>Biometric Attendance:</strong> ফিঙ্গারপ্রিন্ট ও ফেস অ্যাটেন্ডেন্স ডিভাইস এবং রিপোর্টিং সাপোর্ট।</li>
+          <li><strong>Access Control & Door Lock:</strong> নিরাপদ প্রবেশ নিয়ন্ত্রণ ও স্মার্ট লক সলিউশন।</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section id="services">
+    <div class="container">
+      <div class="section-header">
+        <h2>আমাদের সেবাসমূহ</h2>
+        <p>ব্যক্তিগত ব্যবহার থেকে শুরু করে কর্পোরেট বা ইন্ডাস্ট্রিয়াল প্রয়োজন—সবক্ষেত্রেই আমরা দিচ্ছি মানসম্মত হার্ডওয়্যার ও টেকনিক্যাল সাপোর্ট।</p>
+      </div>
+
+      <div class="grid-3">
+        <div class="card">
+          <div class="icon-box">📷</div>
+          <h3>CCTV ও IP ক্যামেরা সিস্টেম</h3>
+          <p>DVR/NVR কনফিগারেশন, মোবাইল মনিটরিং সেটআপ, ক্যাবলিং ও নিয়মিত মেইনটেন্যান্সসহ সম্পূর্ণ সিসিটিভি সলিউশন।</p>
+        </div>
+
+        <div class="card">
+          <div class="icon-box">🖐️</div>
+          <h3>বায়োমেট্রিক অ্যাটেন্ডেন্স</h3>
+          <p>অফিস, স্কুল ও প্রতিষ্ঠানের কর্মীদের হাজিরা ব্যবস্থাপনার জন্য নির্ভুল বায়োমেট্রিক ডিভাইস ইনস্টলেশন ও সেটআপ।</p>
+        </div>
+
+        <div class="card">
+          <div class="icon-box">🔐</div>
+          <h3>অ্যাক্সেস কন্ট্রোল সলিউশন</h3>
+          <p>কার্ড, পিন বা বায়োমেট্রিক অ্যাক্সেস কন্ট্রোল ও ডোর লক সিস্টেমের মাধ্যমে সংবেদনশীল জায়গার বাড়তি নিরাপত্তা।</p>
+        </div>
+
+        <div class="card">
+          <div class="icon-box">🌐</div>
+          <h3>নেটওয়ার্কিং ও রাউটার সেটআপ</h3>
+          <p>অফিস ও প্রতিষ্ঠানের জন্য স্থিতিশীল LAN/Wi-Fi নেটওয়ার্ক ডিজাইন, সুইচ ও রাউটার কনফিগারেশন।</p>
+        </div>
+
+        <div class="card">
+          <div class="icon-box">🛠️</div>
+          <h3>হার্ডওয়্যার ও সফটওয়্যার সাপোর্ট</h3>
+          <p>সিস্টেম ট্রাবলশুটিং, ডিভাইস কনফিগারেশন এবং দ্রুত আফটার-সেলস টেকনিক্যাল সহায়তা।</p>
+        </div>
+
+        <div class="card">
+          <div class="icon-box">📋</div>
+          <h3>কাস্টম প্রজেক্ট ও কোটেশন</h3>
+          <p>আপনার সাইটের ভিজিট ও প্রয়োজন অনুযায়ী সাশ্রয়ী এবং স্বচ্ছ প্রাইস কোটেশন প্রদান।</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="why-us" class="soft-bg">
+    <div class="container">
+      <div class="section-header">
+        <h2>কেন Green Tech IT Solution?</h2>
+        <p>সঠিক পণ্য নির্বাচন, পরিচ্ছন্ন ইনস্টলেশন এবং সময়মতো সাপোর্টই আমাদের কাজের প্রধান শক্তি।</p>
+      </div>
+
+      <div class="stats-grid">
+        <div class="stat-box">
+          <strong>১০০%</strong>
+          <span>কোয়ালিটি চেকড ডিভাইস</span>
+        </div>
+        <div class="stat-box">
+          <strong>দ্রুত</strong>
+          <span>সাইট ভিজিট ও ইনস্টলেশন</span>
+        </div>
+        <div class="stat-box">
+          <strong>স্বচ্ছ</strong>
+          <span>বাজেট ও প্রাইসিং</span>
+        </div>
+        <div class="stat-box">
+          <strong>নির্ভরযোগ্য</strong>
+          <span>টেকনিক্যাল সাপোর্ট</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact">
+    <div class="container">
+      <div class="section-header">
+        <h2>যোগাযোগ ও কোটেশনের অনুরোধ</h2>
+        <p>আপনার প্রয়োজনীয় সেবা বা ডিভাইসের তথ্য পাঠান—আমরা দ্রুত আপনার সাথে যোগাযোগ করব।</p>
+      </div>
+
+      <div class="contact-grid">
+        <div class="contact-info-card">
+          <h3>সরাসরি কথা বলুন</h3>
+          <p>নতুন ইনস্টলেশন, আপগ্রেড বা প্রজেক্ট কোটেশনের জন্য নিচের তথ্য ব্যবহার করে যোগাযোগ করতে পারেন।</p>
+
+          <div class="info-item">
+            <strong>প্রতিষ্ঠান</strong>
+            Green Tech IT Solution
+          </div>
+          <div class="info-item">
+            <strong>ফোন / হটলাইন</strong>
+            +880 1764-376296
+          </div>
+          <div class="info-item">
+            <strong>ইমেইল</strong>
+            info.greentechit.solution@gmail.com
+          </div>
+          <div class="info-item">
+            <strong>কার্যক্ষেত্র</strong>
+            ঢাকা ও আশেপাশের অঞ্চল
+          </div>
+        </div>
+
+        <form id="quoteForm">
+          <div class="form-group">
+            <label for="name">আপনার নাম *</label>
+            <input type="text" id="name" name="name" placeholder="যেমন: মো. কামরুল হাসান" required />
+          </div>
+
+          <div class="form-group">
+            <label for="phone">মোবাইল নম্বর *</label>
+            <input type="tel" id="phone" name="phone" placeholder="01XXXXXXXXX" required />
+          </div>
+
+          <div class="form-group">
+            <label for="service">কোন সেবাটি প্রয়োজন?</label>
+            <select id="service" name="service">
+              <option value="CCTV / IP Camera">CCTV / IP ক্যামেরা সিস্টেম</option>
+              <option value="Biometric Attendance">বায়োমেট্রিক অ্যাটেন্ডেন্স</option>
+              <option value="Access Control">অ্যাক্সেস কন্ট্রোল / ডোর লক</option>
+              <option value="Networking & IT Support">নেটওয়ার্কিং ও আইটি সাপোর্ট</option>
+              <option value="Other">অন্যান্য</option>
+            </select>
+          </div>
+
+          <div class="form-group">
+            <label for="message">বিস্তারিত তথ্য (লোকেশন ও ডিভাইসের সংখ্যা)</label>
+            <textarea id="message" name="message" rows="4" placeholder="আপনার প্রয়োজন বা লোকেশন সম্পর্কে সংক্ষেপে লিখুন..."></textarea>
+          </div>
+
+          <button type="submit" class="btn btn-primary" style="width: 100%;">অনুরোধ পাঠান</button>
+          <div class="form-status" id="formStatus"></div>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <p>© <span id="year"></span> <span>Green Tech IT Solution</span>. সর্বস্বত্ব সংরক্ষিত।</p>
+  </footer>
+
+  <script>
+    // Mobile menu toggle
+    const menuBtn = document.getElementById('menuBtn');
+    const navMenu = document.getElementById('navMenu');
+
+    menuBtn.addEventListener('click', () => {
+      navMenu.classList.toggle('open');
+    });
+
+    navMenu.querySelectorAll('a').forEach(link => {
+      link.addEventListener('click', () => navMenu.classList.remove('open'));
+    });
+
+    // Dynamic year
+    document.getElementById('year').textContent = new Date().getFullYear();
+
+    // Form submission handler (prepares WhatsApp/Email summary)
+    const quoteForm = document.getElementById('quoteForm');
+    const formStatus = document.getElementById('formStatus');
+
+    quoteForm.addEventListener('submit', (e) => {
+      e.preventDefault();
+      const name = document.getElementById('name').value.trim();
+      const phone = document.getElementById('phone').value.trim();
+      const service = document.getElementById('service').value;
+      const message = document.getElementById('message').value.trim();
+
+      const summary = `নাম: ${name}\nফোন: ${phone}\nসেবা: ${service}\nবিস্তারিত: ${message || 'নেই'}`;
+      const waUrl = `https://wa.me/8801764376296?text=${encodeURIComponent(summary)}`;
+
+      formStatus.innerHTML = `ধন্যবাদ ${name}! আপনার তথ্য তৈরি হয়েছে। <a href="${waUrl}" target="_blank" style="color:#047857; text-decoration:underline;">WhatsApp-এ সরাসরি পাঠাতে এখানে ক্লিক করুন</a>।`;
+      quoteForm.reset();
+    });
+  </script>
+</body>
+</html>
